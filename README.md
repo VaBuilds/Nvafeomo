@@ -6,26 +6,25 @@ Currently pursuing an **M.S. in Software Engineering at Penn State** and working
 
 ## 🚀 Featured Projects
 
-**[RimRun](https://apps.apple.com/us/app/rimrun/id6775095534)** · *React Native, TypeScript, Supabase, PostgreSQL*
+**[RimRun](https://apps.apple.com/us/app/rimrun/id6775095534)** · *React Native, TypeScript, Supabase, PostgreSQL*<br>
 A mobile app on the App Store that helps players find 60k+ basketball courts and connect through direct, court, and group chats.
 
-**[Njeli](https://njeli.com/)** · *Java, Spring Boot, Neo4j, GraphQL, AWS*
+**[Njeli](https://njeli.com/)** · *Java, Spring Boot, Neo4j, GraphQL, AWS*<br>
 A genealogy platform that models family trees as graphs, with an AI pipeline (Whisper + Claude API) that turns recorded family stories into structured history.
 
-**[Pulse](https://github.com/Nvafeomo/Pulse)** · *Spring Boot, AWS (SNS, SQS, Lambda, ECS), Redis, Terraform*
+**[Pulse](https://github.com/Nvafeomo/Pulse)** · *Spring Boot, AWS (SNS, SQS, Lambda, ECS), Redis, Terraform*<br>
 A real-time notification platform processing 1,000+ notifications per minute, with infrastructure defined as code and automated deployments.
 
-**[Campus Spaces](https://workspace-management-capstone.vercel.app/)** · *React, TypeScript, PostgreSQL, AWS*
+**[Campus Spaces](https://workspace-management-capstone.vercel.app/)** · *React, TypeScript, PostgreSQL, AWS*<br>
 A lab booking platform built with a 5-person Agile team, using database constraints to prevent double bookings.
-
 
 ## 🛠️ Tech Stack
 
-**Languages:** Java, Python, JavaScript, TypeScript, SQL
-**Backend:** Spring Boot, FastAPI, Express, REST APIs, GraphQL
-**Frontend:** React, React Native, Tailwind CSS
-**Cloud & Data:** AWS, PostgreSQL, Redis, Neo4j, Supabase
-**DevOps:** Docker, Terraform, GitHub Actions, CI/CD, Linux
+- **Languages:** Java, Python, JavaScript, TypeScript, SQL
+- **Backend:** Spring Boot, FastAPI, Express, REST APIs, GraphQL
+- **Frontend:** React, React Native, Tailwind CSS
+- **Cloud & Data:** AWS, PostgreSQL, Redis, Neo4j, Supabase
+- **DevOps:** Docker, Terraform, GitHub Actions, CI/CD, Linux
 
 ## 🏀 Outside of Code
 
